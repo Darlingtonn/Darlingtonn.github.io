@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Profesional | Darling</title>
+  <meta name="description" content="Portafolio profesional de proyectos en Python, Django, SQL y desarrollo web." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">Darling</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+        <button class="theme-toggle" type="button" id="themeToggle">Modo oscuro</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Portafolio Profesional</p>
+        <h1>Proyectos en Python, Django, SQL y desarrollo web.</h1>
+        <p class="hero-text">
+          Este portafolio reúne proyectos académicos y prácticos orientados a la construcción de aplicaciones web, autenticación de usuarios, operaciones CRUD, bases de datos relacionales y documentación técnica.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn secondary" href="https://github.com/Darlingtonn" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Resumen del perfil">
+        <span class="metric">4</span>
+        <p>proyectos preparados para portafolio</p>
+        <span class="metric small">Django · SQL · GitHub Pages</span>
+      </div>
+    </section>
+
+    <section class="section container" id="sobre-mi">
+      <div class="section-header">
+        <p class="eyebrow">Sobre mí</p>
+        <h2>Perfil profesional</h2>
+      </div>
+      <p class="lead">
+        Soy estudiante de desarrollo con interés en crear aplicaciones web funcionales, ordenadas y documentadas. Mi foco está en Python, Django, bases de datos, automatización y construcción de soluciones que puedan resolver necesidades reales.
+      </p>
+    </section>
+
+    <section class="section container" id="proyectos">
+      <div class="section-header">
+        <p class="eyebrow">Proyectos</p>
+        <h2>Trabajos destacados</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-media gradient-card">
+            <span>Django Final</span>
+          </div>
+          <div class="project-content">
+            <h3>E-commerce Django para Portafolio</h3>
+            <p>
+              Proyecto final integrado con catálogo de productos, autenticación, panel protegido y CRUD de productos usando Django ORM.
+            </p>
+            <ul>
+              <li>Login, logout y registro de usuarios.</li>
+              <li>Catálogo público y panel privado.</li>
+              <li>Crear, editar y eliminar productos.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span><span>Django</span><span>SQLite</span><span>CRUD</span>
+            </div>
+            <a href="https://github.com/Darlingtonn/ecommerce-django-portafolio" target="_blank" rel="noopener">Ver repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/modelo-er-modulo5.png" alt="Modelo entidad relación del proyecto SQL de e-commerce" />
+          <div class="project-content">
+            <h3>Base de Datos Relacional para E-commerce</h3>
+            <p>
+              Diseño SQL con usuarios, categorías, productos, stock, pedidos, detalle de pedidos, consultas y transacciones.
+            </p>
+            <div class="tags">
+              <span>SQL</span><span>PostgreSQL</span><span>Modelo ER</span>
+            </div>
+            <a href="https://github.com/Darlingtonn/ecommerce-sql-modulo5" target="_blank" rel="noopener">Ver repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/modulo6-panel.png" alt="Panel de usuario del proyecto Django con autenticación" />
+          <div class="project-content">
+            <h3>E-commerce con Autenticación</h3>
+            <p>
+              Aplicación Django con registro de usuarios, inicio de sesión, cierre de sesión y vista protegida.
+            </p>
+            <div class="tags">
+              <span>Django Auth</span><span>Templates</span><span>Login</span>
+            </div>
+            <a href="https://github.com/Darlingtonn/ecommerce-django-auth-modulo6" target="_blank" rel="noopener">Ver repositorio</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/modulo7-listado.png" alt="Listado de productos del proyecto CRUD con Django" />
+          <div class="project-content">
+            <h3>CRUD de Productos con Django ORM</h3>
+            <p>
+              Proyecto de administración de productos con modelos, formularios, validaciones, templates y operaciones CRUD.
+            </p>
+            <div class="tags">
+              <span>Django ORM</span><span>Forms</span><span>CRUD</span>
+            </div>
+            <a href="https://github.com/Darlingtonn/ecommerce-django-crud-modulo7" target="_blank" rel="noopener">Ver repositorio</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="habilidades">
+      <div class="section-header">
+        <p class="eyebrow">Habilidades</p>
+        <h2>Tecnologías utilizadas</h2>
+      </div>
+      <div class="skills-grid">
+        <span>Python</span>
+        <span>Django</span>
+        <span>Django ORM</span>
+        <span>Django Auth</span>
+        <span>SQL</span>
+        <span>PostgreSQL</span>
+        <span>SQLite</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Git</span>
+        <span>GitHub</span>
+      </div>
+    </section>
+
+    <section class="section container timeline-section">
+      <div class="section-header">
+        <p class="eyebrow">Proceso</p>
+        <h2>Evolución de los proyectos</h2>
+      </div>
+      <div class="timeline">
+        <div>
+          <strong>Módulo 5</strong>
+          <p>Diseño de base de datos relacional para e-commerce.</p>
+        </div>
+        <div>
+          <strong>Módulo 6</strong>
+          <p>Aplicación Django con autenticación y vistas protegidas.</p>
+        </div>
+        <div>
+          <strong>Módulo 7</strong>
+          <p>CRUD de productos, validaciones y uso de ORM.</p>
+        </div>
+        <div>
+          <strong>Módulo 8</strong>
+          <p>Preparación de portafolio profesional en GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact" id="contacto">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2>Revisión de proyectos</h2>
+        <p>
+          Los proyectos están preparados para ser revisados desde GitHub, con README, pasos de instalación y evidencia visual.
+        </p>
+      </div>
+      <a class="btn primary" href="https://github.com/Darlingtonn" target="_blank" rel="noopener">Ir a GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Darling · Portafolio Profesional</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
