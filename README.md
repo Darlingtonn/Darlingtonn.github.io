@@ -15,13 +15,11 @@ Sitio web estático preparado para ser publicado como portafolio profesional en 
 
 ## Publicación recomendada
 
-Crear un repositorio público llamado:
+Repositorio público llamado:
 
 ```text
 Darlingtonn.github.io
 ```
-
-Subir el contenido de esta carpeta a la raíz del repositorio. GitHub Pages usará `index.html` como entrada del sitio.
 
 ## Archivos principales
 
@@ -30,12 +28,4 @@ index.html
 styles.css
 script.js
 assets/img/
-```
-
-## Resultado esperado
-
-Una vez publicado, el portafolio debería quedar disponible en:
-
-```text
-https://Darlingtonn.github.io
 ```
